@@ -1,0 +1,9 @@
+{
+  "name": "Babali Foodies by Almat",
+  "short_name": "Babali Foodies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#7e292b",
+  "icons": []
+}

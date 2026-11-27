@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { ReservationForm } from "@/components/reservation-form";
+export const metadata: Metadata = { title: "Dining Reservations" };
+export default function ReservationsPage(){return <><section className="inner-hero"><div className="wrap inner-hero-inner"><span className="eyebrow">DINING AT BABALI</span><h1>A place at<br/><em>our table.</em></h1><p>Share your preferred date, time and party size. Our team will check availability and be in touch to confirm your request.</p></div></section><section className="contact-section wrap"><div className="contact-details"><span className="eyebrow">PLAN YOUR VISIT</span><h2>Thoughtful food.<br/><em>A warm welcome.</em></h2><p>We look forward to welcoming you. Reservation requests remain pending until our team confirms availability.</p><p>For immediate assistance, call +234 802 352 9422 or +234 807 386 6218.</p></div><ReservationForm/></section></>}
